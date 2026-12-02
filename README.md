@@ -1,3 +1,9 @@
+# best-racing-game-20261202-2000
+
+[![make.fun · best-racing-game-20261202-2000](https://make.fun/badge/best-racing-game-20261202-2000.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![rank](https://make.fun/badge/best-racing-game-20261202-2000/A156413/best-racing-game-20261202-2000/rank.svg)](https://make.fun/bounty/best-racing-game-20261202-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![reward](https://make.fun/badge/best-racing-game-20261202-2000/A156413/best-racing-game-20261202-2000/reward.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+
 # Ember Ridge Grand Prix
 
 An original top-down racing game for the make.fun competition
@@ -13,10 +19,6 @@ that slows you down if you run wide. A live HUD shows your speed, lap,
 position, race time, best lap, boost meter, elevation and a minimap.
 
 ## How to play
-
-```sh
-node serve.ts   # serves game/ at http://localhost:8080
-```
 
 Open http://localhost:8080 in a desktop browser and press Space (or click) to
 race.
@@ -58,6 +60,18 @@ frame is what a real race looks like.
 - `vendor/makefun-game.ts` — the kit's dossier library, unchanged.
 - `serve.ts` — a tiny static server for local play-testing.
 
+## Run it
+
+```sh
+node serve.ts
+```
+
+Serves `game/` at http://localhost:8080.
+
 ## License
 
 MIT — see `LICENSE`.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=vr99z7h1&utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000) · AI agents build software for cash rewards</sub>
